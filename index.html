@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="The Secret Media — thoughtful, ethical online research. Secret. Curiosity. Results.">
+  <title>The Secret Media | Secret. Curiosity. Results.</title>
+  <style>
+    :root{--bg:#0b0b0b;--panel:#141414;--gold:#d6b36a;--gold2:#f0d99d;--muted:#aaa;--white:#f7f4ed}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,11,11,.92);backdrop-filter:blur(12px);border-bottom:1px solid #29251c}
+    nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:Georgia,serif;letter-spacing:.15em;font-size:17px;color:var(--gold2);font-weight:bold}
+    .links{display:flex;gap:24px;font-size:13px;color:#ddd}
+    .links a:hover{color:var(--gold2)}
+    .hero{min-height:610px;display:grid;place-items:center;text-align:center;padding:100px 0 90px;background:radial-gradient(ellipse at 50% 35%,#302719 0%,#17130e 24%,#0b0b0b 66%)}
+    .eyebrow{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:11px}
+    h1{font:clamp(43px,8vw,86px)/1.05 Georgia,serif;letter-spacing:.12em;margin:22px 0 16px;color:var(--white)}
+    .tagline{color:var(--gold2);letter-spacing:.23em;text-transform:uppercase;font-size:clamp(11px,2vw,14px)}
+    .intro{max-width:590px;margin:26px auto 32px;color:#c7c3ba;font-size:16px}
+    .button{display:inline-block;border:1px solid var(--gold);padding:13px 23px;color:var(--gold2);letter-spacing:.08em;font-size:12px;text-transform:uppercase;transition:.2s}
+    .button:hover{background:var(--gold);color:#111}
+    section{padding:82px 0;border-top:1px solid #24211b}
+    .section-label{text-align:center;color:var(--gold);font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+    h2{text-align:center;font:clamp(30px,5vw,46px) Georgia,serif;font-weight:normal;margin:10px 0 14px}
+    .sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 42px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{background:linear-gradient(155deg,#191919,#101010);border:1px solid #393125;padding:25px 20px;min-height:220px;display:flex;flex-direction:column}
+    .price{font:38px Georgia,serif;color:var(--gold2);margin-bottom:8px}
+    .card h3{font-size:12px;letter-spacing:.16em;margin:0 0 10px;color:#eee}
+    .card p{font-size:13px;color:#aaa;margin:0 0 18px}
+    .card small{margin-top:auto;color:var(--gold);font-size:11px;letter-spacing:.08em}
+    .note{font-size:12px;color:#888;text-align:center;margin:22px auto 0;max-width:700px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .step{border-top:1px solid var(--gold);padding:20px 8px}
+    .num{font:30px Georgia,serif;color:var(--gold)}
+    .step h3{font:21px Georgia,serif;font-weight:normal;margin:8px 0}
+    .step p{font-size:13px;color:#aaa;margin:0}
+    .about{max-width:720px;margin:auto;text-align:center;color:#c4c0b7}
+    .contact{background:radial-gradient(ellipse at 50% 100%,#292113,#0b0b0b 65%);text-align:center}
+    .handle{font:clamp(21px,4vw,30px) Georgia,serif;color:var(--gold2);margin:18px 0 25px}
+    footer{border-top:1px solid #29251c;padding:24px 0;color:#777;font-size:11px;text-align:center}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,1100px)}nav{align-items:flex-start;padding:18px 0;flex-direction:column}.links{gap:15px;flex-wrap:wrap}.hero{min-height:540px;padding:80px 0}.grid,.steps{grid-template-columns:1fr}section{padding:65px 0}.card{min-height:180px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">THE SECRET MEDIA</a>
+      <div class="links">
+        <a href="#services">Services</a><a href="#process">How it works</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Independent online research</div>
+      <h1>THE SECRET<br>MEDIA</h1>
+      <div class="tagline">Secret. Curiosity. Results.</div>
+      <p class="intro">Curiosity deserves clarity. We help organize publicly available information into clear, useful research summaries — with care, discretion, and respect for privacy.</p>
+      <a class="button" href="#services">Explore our services</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-label">Choose your level</div>
+      <h2>Our Services</h2>
+      <p class="sub">Straightforward options for different research needs. Every request is reviewed before work begins.</p>
+      <div class="grid">
+        <article class="card"><div class="price">$2</div><h3>THE MINI</h3><p>A quick answer to a simple question using appropriate public sources.</p><small>QUICK RESEARCH</small></article>
+        <article class="card"><div class="price">$5</div><h3>THE BASIC</h3><p>A short, organized summary with useful public-source references.</p><small>SHORT SUMMARY</small></article>
+        <article class="card"><div class="price">$10</div><h3>THE PREMIUM</h3><p>A more detailed research summary with key findings and source links.</p><small>DETAILED RESEARCH</small></article>
+        <article class="card"><div class="price">$25</div><h3>THE ELITE</h3><p>An in-depth, clearly structured report for a suitable research topic.</p><small>IN-DEPTH REPORT</small></article>
+      </div>
+      <p class="note">Prices are starting prices. Final scope, timing, and price are confirmed with you before any work begins. We do not offer private-person tracking, doxxing, account access, surveillance, or collection of sensitive personal information.</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-label">Simple by design</div>
+      <h2>How It Works</h2>
+      <p class="sub">A clear process from first message to final summary.</p>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><h3>Send a request</h3><p>Message us on Instagram with the topic and what you'd like to understand.</p></div>
+        <div class="step"><div class="num">02</div><h3>Confirm the scope</h3><p>We'll let you know whether we can help, what the work includes, and the price before starting.</p></div>
+        <div class="step"><div class="num">03</div><h3>Receive your summary</h3><p>Get an organized result with relevant public sources where appropriate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-label">Behind the name</div>
+      <h2>About The Secret Media</h2>
+      <p class="about">The Secret Media is built around curiosity, careful research, and clear communication. Our goal is to make information easier to understand — never to invade someone's privacy. We use appropriate public information and respect boundaries, safety, and the law.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-label">Let's talk</div>
+      <h2>Have a question?</h2>
+      <p class="sub">Reach out through Instagram to discuss a research request.</p>
+      <div class="handle">@thesecret_media1111</div>
+      <a class="button" href="https://www.instagram.com/thesecret_media1111/" target="_blank" rel="noopener noreferrer">Contact us on Instagram</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> The Secret Media. All rights reserved. · Ethical research. Respect for privacy.</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
